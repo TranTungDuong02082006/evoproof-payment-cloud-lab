@@ -1,2 +1,2 @@
-export const createCheckout = ({ providers, selectProvider, nextAttemptKey }) => request =>
-  providers[selectProvider()](request, nextAttemptKey());
+export const createCheckout = ({ providers, selectProvider }) => request =>
+  providers[selectProvider()](request, request.paymentId);
